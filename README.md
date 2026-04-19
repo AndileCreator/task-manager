@@ -1,0 +1,1 @@
+Full-stack cloud-based task management application built with the MERN stack (MongoDB, Express, React, Node.js). Features user authentication, role-based access control, task assignment, priority management, comments, and an admin dashboard for managing users and tasks.
